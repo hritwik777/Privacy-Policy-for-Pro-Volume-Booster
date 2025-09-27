@@ -1,0 +1,14 @@
+Effective Date: 27/09/2025
+
+The "Pro Volume Booster" Chrome Extension is committed to protecting your privacy.
+
+No Collection of User Data:
+
+This extension does not collect, store, transmit, or share any personal identifiable information, browsing history, media content, or user data whatsoever.
+
+The extension's functionality is limited to locally processing audio streams from HTML5 media elements in your browser using the Web Audio API. All data processing (volume boosting, normalization, and limiting) occurs entirely on your device and is never sent to any external server.
+
+Permissions Used:
+
+The permissions requested (storage, activeTab, scripting, and host permission for <all_urls>) are strictly necessary to persist the user's volume settings and apply audio processing to media on all requested sites. These permissions are not used for data collection.
+
